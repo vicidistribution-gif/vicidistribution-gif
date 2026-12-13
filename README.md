@@ -1,6 +1,6 @@
 # Salut, moi c'est Cheikh 👋
 
-Étudiant en **L2 MIASHS** (Mathématiques & Informatique appliquées aux Sciences Humaines et Sociales) à l'**Université Lumière Lyon 2**, et fondateur de **[VICI Distribution](https://vicidistribution.com)**, une entreprise de distributeurs automatiques basée à Thiès, au Sénégal 🇸🇳.
+Étudiant en **MIASHS** (Mathématiques & Informatique appliquées aux Sciences Humaines et Sociales) à l'**Université Lumière Lyon 2**, et fondateur de **[VICI Distribution](https://vicidistribution.com)**, une entreprise de distributeurs automatiques basée à Thiès, au Sénégal 🇸🇳.
 
 J'aime construire des outils concrets qui répondent à de vrais besoins : applications web et mobiles, automatisation, et analyse de données pour prendre de meilleures décisions.
 
